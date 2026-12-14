@@ -2,6 +2,8 @@
 )](https://matrix.to/#/#agony-forge:keeler.world)
 [![Discord](https://img.shields.io/discord/1145891199346024512?label=discord)](https://discord.gg/6DHKrMJCJE)
 
+# NOTICE: This repository is no longer active. The project has moved to: https://git.keeler.world/agony-forge/agonyforge
+
 # Agony Forge
 **An open source MUD.**  
 Agony Forge is a web based Multi User Domain, or MUD. It is written using Java and Spring Boot using modern security and technology to provide an experience that feels like a telnet session from the 90s in your browser.
